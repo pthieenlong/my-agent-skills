@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website UI Copy"
+  short_description: "Write and review interface text for websites, web apps and CMS"
+  default_prompt: "Use $website-ui-copy to review the UI text on this screen."
