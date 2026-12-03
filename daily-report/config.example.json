@@ -1,0 +1,5 @@
+{
+  "projects": ["-Users-<you>-Projects-<repo>"],
+  "slack_channel": {"id": "C0123456789", "name": "my-channel", "thread_ts": null},
+  "timezone": "Asia/Ho_Chi_Minh"
+}
