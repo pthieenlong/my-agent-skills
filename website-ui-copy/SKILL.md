@@ -1,6 +1,6 @@
 ---
 name: website-ui-copy
-description: Choose, write, or review natural, context-appropriate interface wording for websites and web apps, including CMS and admin dashboards. Use when designing or implementing UI text, labels, actions, status messages, forms, empty states, and errors; also use when reviewing existing interface copy. Respect the product's language, audience, and established terminology. Do not use for marketing campaigns or general technical documentation.
+description: Choose, write, or review natural, context-appropriate interface wording for websites and web apps, including CMS and admin dashboards. Use when designing or implementing UI text, labels, actions, status messages, forms, empty states, and errors, or when writing the response shown after an action (toasts, result dialogs, bulk or sync results, user-facing API messages) in Vietnamese or English; also use when reviewing existing interface copy. Respect the product's language, audience, and established terminology. Do not use for marketing campaigns or general technical documentation.
 ---
 
 # Website UI copy
@@ -22,6 +22,10 @@ Write interface text that helps the actual user understand the current situation
 - For empty states, say what is absent and suggest a relevant next action only if available. For errors, state what happened and a useful next step when known; do not blame the user, expose technical details, or claim a cause that has not been confirmed. For success, describe the completed action, not one that is still pending.
 - For consequential actions, make the button and confirmation identify the actual action and object; mention irreversible effects only when established. Do not imply deletion, publication, notifications, or other effects without evidence.
 - Accessible names should describe the control's purpose and match visible text where applicable. Check text in context for ambiguity, truncation and consistency; do not rely on color, icons, or placeholders alone to convey meaning.
+
+## Write response messages
+
+Before writing or reviewing text that reports the result of an action, read [references/response-messages.md](references/response-messages.md). Establish from the code what actually happened in each system, then lead with that result, followed by the reason and next step when known. Never report success for an action that was blocked, is still running, or has an unknown result, even if the requested wording says so.
 
 ## Quick examples (adapt to actual behavior)
 
